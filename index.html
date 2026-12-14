@@ -15,7 +15,8 @@ a:hover{text-decoration:underline}
 header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);z-index:9}
 .bar{display:flex;align-items:center;gap:14px;height:68px}
 .logo{display:flex;align-items:center;gap:10px;color:var(--cyan);font-weight:800;letter-spacing:.12em;font-size:17px}
-.logo svg.mark{width:26px;height:35px;display:block}
+.logo img.mark{width:34px;height:34px;display:block}
+.herologo{width:300px;max-width:70%;height:auto;margin-bottom:18px}
 .logo .en{color:var(--ink)}
 nav{margin-left:auto;display:flex;gap:20px;font-size:14px}
 nav a{color:var(--dim)}
@@ -37,16 +38,18 @@ footer a{color:var(--dim)}
 .small{font-size:13px;color:var(--dim)}
 @media(max-width:560px){.hero{padding:48px 0 36px}h1{font-size:26px}nav{gap:14px}}
 </style>
+<link rel="icon" type="image/png" href="./favicon.png">
+<link rel="apple-touch-icon" href="./img/icon-180.png">
 </head>
 <body>
 <header><div class="wrap bar">
-<a class="logo" href="./"><!--LOGO--><span>SEMA<span class="en">GRAM</span></span></a>
+<a class="logo" href="./"><img class="mark" src="./img/logo-mark.png" alt="" width="34" height="34"><span>SEMA<span class="en">GRAM</span></span></a>
 <nav><a href="./#games">게임</a><a href="./privacy.html">개인정보</a><a href="./terms.html">이용약관</a><a href="./#contact">문의</a></nav>
 </div></header>
 <main class="wrap">
 
 <div class="hero">
-<!--HERO-LOGO-->
+<img class="herologo" src="./img/logo-full.png" alt="Semagram Studio 로고" width="300" height="273">
 <h1>Semagram Studio</h1>
 <p class="sub">세마그램 스튜디오 — 1인 게임 개발 스튜디오</p>
 <p class="kr">작지만 오래 붙잡게 되는 게임을 만듭니다.</p>
