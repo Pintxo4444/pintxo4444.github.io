@@ -35,6 +35,11 @@ li{margin:4px 0}
 .tag{display:inline-block;font-size:12px;color:var(--cyan);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-bottom:10px}
 footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--dim);font-size:13px}
 footer a{color:var(--dim)}
+.tw{overflow-x:auto;margin:0 0 12px}
+table{border-collapse:collapse;width:100%;font-size:14px;color:#CBD6E6}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel);color:var(--ink);white-space:nowrap}
+.card ul{margin-bottom:0}
 .small{font-size:13px;color:var(--dim)}
 @media(max-width:560px){.hero{padding:48px 0 36px}h1{font-size:26px}nav{gap:14px}}
 </style>
@@ -50,47 +55,168 @@ footer a{color:var(--dim)}
 
 <section style="border-top:none">
 <h2>개인정보 처리방침</h2>
-<p class="small">시행일: 2026년 12월 7일</p>
-<p>세마그램 스튜디오(이하 "스튜디오")는 이용자의 개인정보를 소중히 다루며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 스튜디오가 만든 게임과 이 웹사이트에 적용됩니다.</p>
+<p class="small">시행일: 2026. 12. 16. · <a href="#en">English version</a></p>
+<p>세마그램 스튜디오(Semagram Studio, 이하 "스튜디오")는 「개인정보 보호법」 등 관련 법령을 지키며, 이용자의 개인정보를 꼭 필요한 만큼만 다룹니다. 이 방침은 스튜디오가 만든 모바일 게임(Reel Fleet 등, 이하 "게임")과 이 웹사이트에 적용됩니다.</p>
 
-<h3>1. 수집하는 정보</h3>
-<p>스튜디오는 게임 이용을 위해 이름, 전화번호, 주소 등 이용자를 직접 식별할 수 있는 정보를 수집하지 않습니다. 회원가입 절차도 없습니다. 게임 진행 기록은 이용자의 기기 안에만 저장됩니다.</p>
-<p>다만 게임 안에 들어가는 아래 외부 서비스가 기기 정보를 자동으로 수집할 수 있습니다.</p>
+<div class="card">
+<p><strong>한눈에 보기</strong></p>
 <ul>
-<li><strong>Google AdMob</strong>(광고 노출·측정): 광고 식별자, 기기 종류, 운영체제, 대략적인 지역, 광고 조회·클릭 기록</li>
-<li><strong>Google Play 서비스</strong>(앱 설치·결제·오류 보고): 앱 버전, 기기 정보, 오류 기록</li>
+<li>회원가입이 없습니다. 이름, 전화번호, 주소, 위치, 연락처, 사진을 수집하지 않습니다.</li>
+<li>게임 진행 기록은 이용자의 기기 안에만 저장되며 스튜디오 서버로 보내지 않습니다.</li>
+<li>광고와 결제는 구글의 서비스를 쓰며, 이 과정에서 광고 식별자 등 기기 정보가 구글로 전송될 수 있습니다.</li>
+<li>스튜디오는 이용자 정보를 판매하지 않습니다.</li>
 </ul>
-<p>각 서비스가 수집하는 항목과 이용 방법은 해당 사업자의 방침을 따릅니다. <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">구글 광고 정책</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">구글 개인정보처리방침</a>을 참고해 주세요.</p>
+</div>
 
-<h3>2. 이용 목적</h3>
+<h3>1. 처리하는 개인정보 항목과 수집 방법</h3>
+<p><strong>가. 스튜디오가 직접 받는 정보</strong></p>
+<div class="tw"><table>
+<tr><th>상황</th><th>항목</th><th>수집 방법</th></tr>
+<tr><td>게임 이용</td><td>없음 (선장 이름, 진행 기록, 설정은 기기 안에만 저장)</td><td>해당 없음</td></tr>
+<tr><td>문의·환불 요청</td><td>이메일 주소, 이용자가 적어 보낸 내용, 필요한 경우 주문 번호와 기기·앱 버전</td><td>이용자가 메일로 직접 보냄</td></tr>
+</table></div>
+<p><strong>나. 게임에 들어 있는 외부 서비스가 자동으로 수집하는 정보</strong></p>
+<div class="tw"><table>
+<tr><th>서비스(사업자)</th><th>항목</th><th>쓰는 곳</th></tr>
+<tr><td>Google AdMob (Google LLC)</td><td>광고 식별자, IP 주소와 이를 통한 대략적인 지역, 기기 종류·운영체제·언어, 앱 버전, 광고 조회·클릭 기록, 진단 정보</td><td>광고 노출, 광고 횟수 제한, 부정 클릭 방지, 광고 수익 정산</td></tr>
+<tr><td>Google Play 결제 (Google LLC 및 계열사)</td><td>구매 내역, 주문 번호 (카드 번호 등 결제 수단 정보는 구글이 처리하며 스튜디오는 받지 않음)</td><td>인앱 상품 결제, 구매 복원, 환불</td></tr>
+<tr><td>Google Play 서비스 (Google LLC)</td><td>앱 설치·업데이트 정보, 기기 정보, 오류·비정상 종료 기록</td><td>앱 배포, 오류 확인과 개선</td></tr>
+</table></div>
+<p>각 서비스가 정보를 다루는 방법은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">구글 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">구글이 파트너 앱의 정보를 이용하는 방법</a>에서 확인할 수 있습니다. 게임에 새 외부 서비스(예: 순위표, 분석 도구)를 넣으면 이 표에 먼저 올립니다.</p>
+
+<h3>2. 처리 목적</h3>
 <ul>
-<li>게임 실행과 저장, 오류 확인 및 개선</li>
+<li>게임 실행과 진행 저장, 오류 확인 및 품질 개선</li>
 <li>광고 노출과 광고 수익 정산</li>
-<li>결제 처리와 환불(결제 정보는 앱 마켓이 처리하며 스튜디오는 보관하지 않습니다)</li>
-<li>문의에 대한 답변</li>
+<li>인앱 상품 결제 처리, 구매 복원, 환불</li>
+<li>문의·불만 처리와 법령상 의무 이행</li>
+</ul>
+<p>스튜디오는 위 목적 밖으로 정보를 쓰지 않으며, 목적이 바뀌면 미리 알리고 필요한 경우 동의를 받습니다.</p>
+
+<h3>3. 보유 기간과 파기</h3>
+<ul>
+<li>게임 진행 기록: 기기 안에만 있으며, 앱을 삭제하거나 기기의 앱 데이터를 지우면 함께 삭제됩니다.</li>
+<li>문의 메일: 처리를 마친 날부터 1년 뒤 삭제합니다.</li>
+<li>결제·환불과 관련해 스튜디오가 받은 기록: 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 대금 결제 및 재화 공급 기록 5년, 소비자 불만 또는 분쟁 처리 기록 3년 동안 보관한 뒤 삭제합니다.</li>
+<li>외부 서비스가 수집한 정보: 해당 사업자의 방침에 따릅니다.</li>
+</ul>
+<p>보유 기간이 끝난 전자 파일은 복구할 수 없는 방법으로 지체 없이 삭제합니다.</p>
+
+<h3>4. 제3자 제공</h3>
+<p>스튜디오는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 다만 법령에 근거가 있거나 수사기관이 법령이 정한 절차에 따라 요구하는 경우는 예외입니다.</p>
+
+<h3>5. 처리 위탁과 국외 이전</h3>
+<p>광고와 결제, 앱 배포를 위해 아래와 같이 외부 사업자의 서비스를 이용하며, 이 과정에서 정보가 국외로 전송될 수 있습니다.</p>
+<div class="tw"><table>
+<tr><th>받는 자</th><th>이전 국가</th><th>항목</th><th>목적</th><th>시기와 방법</th><th>보유 기간</th></tr>
+<tr><td>Google LLC<br><span class="small">googlekrsupport@google.com</span></td><td>미국 등 구글 데이터 센터가 있는 국가</td><td>위 1. 나.의 항목</td><td>광고 제공, 결제 처리, 앱 배포와 오류 보고</td><td>게임 실행, 광고 시청, 결제 시 통신망을 통해 전송</td><td>구글 방침에 따름</td></tr>
+</table></div>
+<p>국외 이전을 원하지 않으면 기기 설정에서 광고 식별자를 삭제하거나 맞춤 광고를 끌 수 있고, 게임 이용을 멈추고 앱을 삭제할 수 있습니다. 맞춤 광고를 꺼도 게임은 그대로 이용할 수 있습니다.</p>
+
+<h3>6. 광고 식별자와 맞춤 광고 설정</h3>
+<p>게임은 쿠키를 쓰지 않지만, 광고 서비스가 기기의 광고 식별자를 이용합니다. 이용자는 다음과 같이 관리할 수 있습니다.</p>
+<ul>
+<li>안드로이드: 설정 &gt; 보안 및 개인정보 보호 &gt; 개인정보 보호 &gt; 광고 (또는 설정 &gt; Google &gt; 광고)에서 광고 ID 재설정·삭제</li>
+<li>구글 계정: <a href="https://myadcenter.google.com" target="_blank" rel="noopener">내 광고 센터</a>에서 맞춤 광고 끄기</li>
+<li>유럽경제지역·영국·스위스 이용자에게는 게임을 처음 켤 때 광고 동의 창이 뜨며, 게임 설정에서 언제든 다시 고를 수 있습니다.</li>
 </ul>
 
-<h3>3. 보유 기간</h3>
-<p>스튜디오는 이용자 정보를 직접 보관하지 않습니다. 문의 메일은 답변을 마친 뒤 1년 안에 삭제합니다. 외부 서비스가 수집한 정보의 보유 기간은 해당 사업자의 방침을 따릅니다.</p>
+<h3>7. 이용자의 권리와 행사 방법</h3>
+<p>이용자는 언제든 자신의 개인정보에 대해 열람, 정정, 삭제, 처리 정지, 동의 철회를 요구할 수 있습니다. 아래 메일로 요청하시면 본인 확인 뒤 10일 안에 처리 결과를 알려 드립니다. 법정대리인이나 위임받은 사람을 통해서도 요청할 수 있습니다.</p>
+<ul>
+<li>게임 기록 삭제: 앱을 삭제하거나, 기기 설정의 앱 정보에서 저장공간 데이터를 지웁니다. 스튜디오 서버에는 기록이 없습니다.</li>
+<li>문의 메일 삭제: <a href="mailto:semagramstudio@gmail.com">semagramstudio@gmail.com</a>으로 요청</li>
+<li>구글이 보관하는 광고·결제 정보: <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">구글 계정의 데이터 및 개인 정보 보호</a>에서 확인·삭제</li>
+</ul>
 
-<h3>4. 제3자 제공과 처리 위탁</h3>
-<p>스튜디오는 이용자 정보를 제3자에게 판매하거나 제공하지 않습니다. 위 1.에 적은 광고·마켓 서비스 이용은 그 서비스 제공을 위한 범위에 한합니다.</p>
+<h3>8. 아동의 개인정보</h3>
+<p>게임은 만 14세 미만 아동을 대상으로 하지 않으며, 스튜디오는 아동의 개인정보를 알면서 수집하지 않습니다. 아동의 정보가 수집된 사실을 알게 되면 지체 없이 삭제합니다. 보호자께서 이런 사실을 발견하시면 아래 메일로 알려 주세요.</p>
 
-<h3>5. 이용자의 권리</h3>
-<p>이용자는 기기 설정에서 광고 식별자를 재설정하거나 맞춤 광고를 끌 수 있습니다. 안드로이드는 설정 &gt; 개인정보 보호 &gt; 광고에서 바꿀 수 있습니다. 게임 저장 기록은 앱을 지우면 함께 삭제됩니다. 그 밖에 열람·삭제를 원하시면 아래 메일로 요청해 주세요.</p>
+<h3>9. 안전성 확보 조치</h3>
+<ul>
+<li>수집 최소화: 스튜디오는 이용자 정보를 모으는 자체 서버를 두지 않습니다.</li>
+<li>접근 통제: 문의 메일과 개발자 계정은 대표 1인만 접근하며 2단계 인증을 씁니다.</li>
+<li>전송 구간 보호: 외부 서비스와의 통신은 암호화된 연결(HTTPS)로 이루어집니다.</li>
+</ul>
 
-<h3>6. 아동의 개인정보</h3>
-<p>스튜디오의 게임은 만 14세 미만 아동을 주된 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
-
-<h3>7. 안전 조치</h3>
-<p>스튜디오는 이용자 정보를 직접 보관하지 않으며, 업무에 쓰는 계정에는 2단계 인증을 적용합니다.</p>
-
-<h3>8. 개인정보 보호책임자</h3>
+<h3>10. 개인정보 보호책임자</h3>
 <p>책임자: 이국현 (세마그램 스튜디오 대표)<br>연락처: <a href="mailto:semagramstudio@gmail.com">semagramstudio@gmail.com</a></p>
-<p class="small">개인정보 침해에 대한 신고·상담은 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr), 개인정보 분쟁조정위원회(1833-6972, kopico.go.kr)에 하실 수 있습니다.</p>
 
-<h3>9. 방침 변경</h3>
-<p>이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 올립니다.</p>
+<h3>11. 권익 침해 구제 방법</h3>
+<ul>
+<li>개인정보침해신고센터: 국번 없이 118, <a href="https://privacy.kisa.or.kr" target="_blank" rel="noopener">privacy.kisa.or.kr</a></li>
+<li>개인정보분쟁조정위원회: 1833-6972, <a href="https://www.kopico.go.kr" target="_blank" rel="noopener">kopico.go.kr</a></li>
+<li>대검찰청 사이버수사과: 국번 없이 1301, <a href="https://www.spo.go.kr" target="_blank" rel="noopener">spo.go.kr</a></li>
+<li>경찰청 사이버수사국: 국번 없이 182, <a href="https://ecrm.police.go.kr" target="_blank" rel="noopener">ecrm.police.go.kr</a></li>
+</ul>
+
+<h3>12. 방침의 변경</h3>
+<p>이 방침이 바뀌면 시행 7일 전부터 이 페이지에 바뀐 내용과 시행일을 올립니다. 이용자 권리에 중요한 변경은 30일 전에 알립니다.</p>
+<ul class="small">
+<li>2026. 12. 16. 항목·국외 이전·권리 행사 방법을 자세히 적고 영문판을 더함</li>
+<li>2026. 12. 7. 처음 시행</li>
+</ul>
+</section>
+
+<section id="en" lang="en">
+<h2>Privacy Policy</h2>
+<p class="small">Effective: 16 December 2026</p>
+<p>Semagram Studio ("we") makes mobile games such as Reel Fleet (the "Games"). This policy explains what information is handled when you play our Games or visit this website. If the Korean and English versions differ, the Korean version prevails.</p>
+
+<h3>1. Summary</h3>
+<ul>
+<li>There is no account or sign-up. We do not collect your name, phone number, address, precise location, contacts, or photos.</li>
+<li>Game progress is stored only on your device and is not sent to our servers.</li>
+<li>Ads and purchases are provided by Google services, which may receive device information such as your advertising ID.</li>
+<li>We do not sell your personal information.</li>
+</ul>
+
+<h3>2. Information handled</h3>
+<div class="tw"><table>
+<tr><th>Source</th><th>Data</th><th>Purpose</th></tr>
+<tr><td>You, by email</td><td>Email address, the content of your message, and, if needed, order number and device or app version</td><td>Support and refunds</td></tr>
+<tr><td>Google AdMob (Google LLC)</td><td>Advertising ID, IP address and approximate location derived from it, device type, operating system, language, app version, ad views and clicks, diagnostics</td><td>Showing ads, frequency capping, fraud prevention, ad revenue reporting</td></tr>
+<tr><td>Google Play Billing (Google LLC and affiliates)</td><td>Purchase history and order number. Payment card details are handled by Google and never reach us.</td><td>In-app purchases, restoring purchases, refunds</td></tr>
+<tr><td>Google Play services (Google LLC)</td><td>Install and update information, device information, crash logs</td><td>Distribution, fixing errors</td></tr>
+</table></div>
+<p>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from apps that use its services</a>.</p>
+
+<h3>3. Legal bases (EEA, UK, Switzerland)</h3>
+<ul>
+<li>Performance of a contract: running the Game and processing purchases</li>
+<li>Consent: personalized advertising. A consent message appears on first launch, and you can change your choice at any time in the Game settings.</li>
+<li>Legitimate interests: non-personalized ads, fraud prevention, fixing errors</li>
+<li>Legal obligation: keeping transaction and dispute records</li>
+</ul>
+
+<h3>4. Sharing and international transfers</h3>
+<p>We do not sell or rent personal information. Information listed above is processed by Google LLC on servers in the United States and other countries where Google operates. We disclose information only where the law requires it.</p>
+
+<h3>5. Retention and deletion</h3>
+<ul>
+<li>Game progress: on your device only. It is removed when you uninstall the Game or clear its storage.</li>
+<li>Support emails: deleted one year after the request is closed.</li>
+<li>Transaction and dispute records we receive: kept for 5 years and 3 years respectively, as Korean e-commerce law requires.</li>
+<li>Data held by Google: according to Google's policies.</li>
+</ul>
+
+<h3>6. Your choices and rights</h3>
+<ul>
+<li>Reset or delete your advertising ID in Android Settings &gt; Privacy &gt; Ads, or turn off personalized ads at <a href="https://myadcenter.google.com" target="_blank" rel="noopener">My Ad Center</a>.</li>
+<li>You may ask to access, correct, delete, restrict, or object to the processing of your personal information, withdraw consent, or request a copy. Email <a href="mailto:semagramstudio@gmail.com">semagramstudio@gmail.com</a>. We reply within 10 days.</li>
+<li>California residents: we do not sell personal information, and we do not share it for cross-context behavioral advertising without the choices described above. You will not be treated differently for exercising your rights.</li>
+<li>You may also complain to your local data protection authority.</li>
+</ul>
+
+<h3>7. Children</h3>
+<p>The Games are not directed to children under 14 (or the age required in your country, such as 13 in the United States or up to 16 in parts of the EEA). We do not knowingly collect personal information from children. If you believe a child has provided information, contact us and we will delete it.</p>
+
+<h3>8. Security</h3>
+<p>We do not operate servers that collect player data. Our support mailbox and developer account are accessed only by the owner and protected with 2-step verification. Communication with third-party services uses encrypted connections.</p>
+
+<h3>9. Changes and contact</h3>
+<p>We post changes on this page at least 7 days before they take effect, or 30 days for changes that materially affect your rights.</p>
+<p>Data controller: Semagram Studio (Lee Gook Hyeon), Republic of Korea<br>Contact: <a href="mailto:semagramstudio@gmail.com">semagramstudio@gmail.com</a></p>
 </section>
 
 </main>
